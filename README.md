@@ -1,0 +1,2 @@
+-- Cài đặt database
+-- clone repo về máy

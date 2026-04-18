@@ -1,0 +1,8 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.dwproj.user
+*.suo
+IncrementalAnalysisServicesDbCache.xml
+Project.params
